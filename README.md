@@ -86,8 +86,6 @@ Then edit `config.json`:
 }
 ```
 
-> ⚠️ `config.json` holds your app password in plain text. It's listed in `.gitignore`, so
-> **never commit it**. Only `config.example.json` belongs in the repo.
 
 ### 4. Test your email
 
